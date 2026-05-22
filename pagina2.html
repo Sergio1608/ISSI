@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contabilidad con Ingrid - Guía de estudio rápido</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+      body {
+        font-family: 'Cormorant Garamond', serif;
+        background: #EFE3E1;
+        color: #4F2D3D;
+      }
+      .font-display {
+        font-family: 'Bodoni Moda', serif;
+      }
+      .bg-paper {
+        background: linear-gradient(180deg, #EFE3E1 0%, #F5E7E5 100%);
+      }
+      .animate-fade-up {
+        animation: fadeUp 0.9s ease forwards;
+        opacity: 0;
+      }
+      @keyframes fadeUp {
+        from {
+          transform: translateY(18px);
+          opacity: 0;
+        }
+        to {
+          transform: translateY(0);
+          opacity: 1;
+        }
+      }
+      .accordion-panel {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.45s cubic-bezier(0.08, 0.82, 0.17, 1);
+      }
+      .accordion-active .accordion-panel {
+        max-height: 1200px;
+      }
+      .accordion-title {
+        transition: transform 0.3s ease;
+      }
+      .accordion-active .accordion-title {
+        transform: rotate(2deg);
+      }
+      .note-shadow {
+        box-shadow: 0 24px 80px rgba(79, 45, 61, 0.08);
+      }
+      .btn-mauve {
+        background-color: #B97A8C;
+      }
+      .btn-mauve:hover {
+        background-color: #a36d7b;
+      }
+    </style>
+  </head>
+  <body class="bg-paper text-[#4F2D3D]">
+    <main class="max-w-7xl mx-auto px-6 py-10">
+      <section class="grid lg:grid-cols-2 gap-10 items-center mb-12 animate-fade-up">
+        <div class="space-y-6">
+          <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#D8C5C6]/90 text-sm tracking-wide text-[#4F2D3D] font-semibold">
+            Cuaderno Digital • Repaso rápido
+          </div>
+          <h1 class="font-display text-5xl md:text-6xl leading-tight text-[#4F2D3D]">
+            Contabilidad con Ingrid
+          </h1>
+          <p class="text-lg md:text-xl italic text-[#4F2D3D]/90 max-w-2xl">
+            Un espacio diseñado con mucho amor para acompañarte en cada ciclo, repasar tus clases y asegurar tu éxito académico.
+          </p>
+          <div class="grid gap-5">
+            <div class="rounded-[2rem] border border-[#B97A8C]/20 bg-[#D8C5C6]/90 p-6 note-shadow">
+              <label class="block text-sm font-semibold mb-3">Buscar tema o paso rápido</label>
+              <input
+                id="searchInput"
+                type="text"
+                placeholder="Escribe aquí: SUNAT, IGV, balance, NIIF..."
+                class="w-full rounded-3xl border border-[#B97A8C]/30 bg-white/80 px-4 py-3 text-[#4F2D3D] outline-none focus:border-[#B97A8C] focus:ring-2 focus:ring-[#B97A8C]/20"
+              />
+            </div>
+            <div class="rounded-[2rem] border border-[#B97A8C]/20 bg-[#CDB7BB]/90 p-6 note-shadow">
+              <p class="text-sm uppercase tracking-[0.18em] mb-4 text-[#4F2D3D]/80">Ecuación contable básica</p>
+              <div class="rounded-3xl bg-white p-6 shadow-inner">
+                <div class="text-sm text-[#4F2D3D]/70 mb-2">Activo</div>
+                <div class="text-3xl font-display text-[#4F2D3D]">=</div>
+                <div class="text-sm text-[#4F2D3D]/70 mt-2">Pasivo + Patrimonio</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="rounded-3xl overflow-hidden border border-[#B97A8C]/20 bg-white note-shadow">
+          <img
+            src="img/img-cabecera.jpg"
+            alt="Cabecera contabilidad"
+            class="w-full h-[420px] object-cover transition-all duration-500 hover:scale-105"
+          />
+        </div>
+      </section>
+
+      <section class="space-y-8 animate-fade-up" id="guideSection">
+        <div class="rounded-[2rem] border border-[#B97A8C]/25 bg-[#D8C5C6]/85 p-8 note-shadow">
+          <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 mb-8">
+            <div>
+              <p class="text-sm uppercase tracking-[0.24em] mb-2 text-[#4F2D3D]/60">Módulo interactivo</p>
+              <h2 class="font-display text-3xl text-[#4F2D3D]">Guía Práctica: Declaración Mensual (Declara Fácil)</h2>
+            </div>
+          </div>
+          <div class="space-y-4">
+            <article class="rounded-3xl bg-white p-6 border border-[#B97A8C]/10 searchable-card">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <p class="text-sm uppercase tracking-[0.18em] text-[#4F2D3D]/70">Paso 1</p>
+                  <h3 class="font-display text-2xl text-[#4F2D3D] mt-2">Acceso al Portal SOL</h3>
+                </div>
+                <button
+                  class="btn-mauve rounded-full px-5 py-3 text-sm font-semibold text-white shadow-sm hover:shadow-lg transition-all"
+                  onclick="window.open('https://www.sunat.gob.pe/sol.html','_blank')"
+                >
+                  Abrir Portal SOL
+                </button>
+              </div>
+              <p class="mt-4 text-[#4F2D3D]/85 leading-relaxed">
+                Ingresar a SUNAT Virtual, sección «Mis Declaraciones y Pagos» usando RUC, Usuario y Clave SOL. Es el primer paso para iniciar la Declaración Fácil 621 sin salir del flujo de estudio.
+              </p>
+            </article>
+            <article class="rounded-3xl bg-white p-6 border border-[#B97A8C]/10 searchable-card">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <p class="text-sm uppercase tracking-[0.18em] text-[#4F2D3D]/70">Paso 2</p>
+                  <h3 class="font-display text-2xl text-[#4F2D3D] mt-2">Información General</h3>
+                </div>
+              </div>
+              <p class="mt-4 text-[#4F2D3D]/85 leading-relaxed">
+                Seleccionar el periodo tributario (mes y año), elegir declaración original o rectificatoria y definir el régimen: MYPE, Especial o General. Por defecto el sistema carga moneda en Soles para mantener la coherencia declarativa.
+              </p>
+            </article>
+            <article class="rounded-3xl bg-white p-6 border border-[#B97A8C]/10 searchable-card">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <p class="text-sm uppercase tracking-[0.18em] text-[#4F2D3D]/70">Paso 3</p>
+                  <h3 class="font-display text-2xl text-[#4F2D3D] mt-2">Casilla de Ventas (Ingresos)</h3>
+                </div>
+              </div>
+              <p class="mt-4 text-[#4F2D3D]/85 leading-relaxed">
+                Registrar el monto total neto de las ventas gravadas del mes en la Casilla 100. El sistema calcula automáticamente el 18% del IGV en la Casilla 101 para que no debas calcularlo a mano.
+              </p>
+            </article>
+            <article class="rounded-3xl bg-white p-6 border border-[#B97A8C]/10 searchable-card">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <p class="text-sm uppercase tracking-[0.18em] text-[#4F2D3D]/70">Paso 4</p>
+                  <h3 class="font-display text-2xl text-[#4F2D3D] mt-2">Casilla de Compras (Gastos/Crédito Fiscal)</h3>
+                </div>
+              </div>
+              <p class="mt-4 text-[#4F2D3D]/85 leading-relaxed">
+                Registrar las compras destinadas a ventas gravadas en la Casilla 107. Esto genera el Crédito Fiscal en la Casilla 108. El IGV de las ventas menos el IGV de las compras revela el impuesto a pagar o el saldo a favor.
+              </p>
+            </article>
+            <article class="rounded-3xl bg-white p-6 border border-[#B97A8C]/10 searchable-card">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <p class="text-sm uppercase tracking-[0.18em] text-[#4F2D3D]/70">Paso 5</p>
+                  <h3 class="font-display text-2xl text-[#4F2D3D] mt-2">Determinación de la Deuda y Pago</h3>
+                </div>
+              </div>
+              <p class="mt-4 text-[#4F2D3D]/85 leading-relaxed">
+                Calcular el tributo a pagar de IGV y el pago a cuenta del Impuesto a la Renta según el régimen. Luego, elegir agregar a la bandeja y finalizar con débito en cuenta, tarjeta de crédito o la cuenta de detracciones del Banco de la Nación.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <section class="grid lg:grid-cols-2 gap-8 animate-fade-up">
+          <div class="rounded-[2rem] border border-[#B97A8C]/25 bg-[#CDB7BB]/85 p-8 note-shadow">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-2 h-10 rounded-full bg-[#B97A8C]"></div>
+              <div>
+                <p class="text-sm uppercase tracking-[0.18em] text-[#4F2D3D]/70">Balance contable</p>
+                <h3 class="font-display text-3xl text-[#4F2D3D]">¿Cómo hacer un balance contable?</h3>
+              </div>
+            </div>
+            <p class="text-[#4F2D3D]/85 leading-relaxed mb-6">
+              Estructura los saldos del Libro Mayor en Activo, Pasivo y Patrimonio respetando el principio de equilibrio. Activo siempre debe ser igual a Pasivo más Patrimonio para que la información financiera esté completa y confiable.
+            </p>
+            <div class="rounded-3xl bg-white p-6 border border-[#B97A8C]/10">
+              <ul class="space-y-4 text-[#4F2D3D]/90">
+                <li><span class="font-semibold">Activo:</span> bienes y derechos que posee la empresa.</li>
+                <li><span class="font-semibold">Pasivo:</span> obligaciones y deudas.</li>
+                <li><span class="font-semibold">Patrimonio:</span> capital propio y resultados acumulados.</li>
+              </ul>
+            </div>
+            <button
+              class="mt-6 btn-mauve rounded-full px-6 py-3 text-white font-semibold transition-all"
+              onclick="window.open('https://www.smv.gob.pe/','_blank')"
+            >
+              Ver sitio SMV
+            </button>
+          </div>
+          <div class="rounded-[2rem] border border-[#B97A8C]/25 bg-white p-8 note-shadow">
+            <h3 class="font-display text-3xl text-[#4F2D3D] mb-4">Malla académica</h3>
+            <p class="text-[#4F2D3D]/85 leading-relaxed mb-6">
+              Seis ciclos con contenido técnico real y vigente del entorno contable peruano, organizado para repasar con claridad y avanzar con seguridad.
+            </p>
+            <div class="space-y-4" id="curriculumAccordions">
+              <div class="rounded-3xl border border-[#B97A8C]/10 overflow-hidden bg-[#EFE3E1] accordion-item">
+                <button class="w-full flex items-center justify-between p-5 accordion-title text-left" type="button">
+                  <span class="font-display text-lg text-[#4F2D3D]">Nivel 1 • Ciclos 1 y 2</span>
+                  <span class="text-[#4F2D3D]/70">+</span>
+                </button>
+                <div class="accordion-panel px-5 pb-5 pt-0">
+                  <ul class="space-y-3 text-[#4F2D3D]/90">
+                    <li><a href="https://emprender.sunat.gob.pe/ruc/regimenes-tributarios-mype/regimenes-tributarios" target="_blank" class="font-semibold text-[#4F2D3D] hover:text-[#B97A8C]">Regímenes SUNAT</a></li>
+                    <li><a href="https://www.investopedia.com/terms/a/accounting-equation.asp" target="_blank" class="font-semibold text-[#4F2D3D] hover:text-[#B97A8C]">Ecuación Contable</a></li>
+                    <li><a href="https://www.youtube.com/watch?v=nilGlPwTx30&pp=ygUOcGFydGlkYSBkb2JsZSA%3D" target="_blank" class="font-semibold text-[#4F2D3D] hover:text-[#B97A8C]">Partida Doble</a></li>
+                    <li><a href="https://orientacion.sunat.gob.pe/comprobantes-de-pago-empresas" target="_blank" class="font-semibold text-[#4F2D3D] hover:text-[#B97A8C]">Comprobantes</a></li>
+                    <li><a href="https://www.defontana.com/blog/pe/pcge-aspectos-esenciales-para-una-contabilidad-organizada" target="_blank" class="font-semibold text-[#4F2D3D] hover:text-[#B97A8C]">PCGE</a></li>
+                    <li><a href="https://emprender.sunat.gob.pe/comprobantes-libros/registros-libros-electronicos/libros-registros-contables-obligatorios" target="_blank" class="font-semibold text-[#4F2D3D] hover:text-[#B97A8C]">Libros SUNAT</a></li>
+                    <li><a href="https://youtu.be/fKYnZt2xTs4" target="_blank" class="font-semibold text-[#4F2D3D] hover:text-[#B97A8C]">Ciclo Contable</a></li>
+                    <li><a href="https://economipedia.com/definiciones/microeconomia.html" target="_blank" class="font-semibold text-[#4F2D3D] hover:text-[#B97A8C]">Microeconomía</a></li>
+                    <li><a href="https://www.ccpll.org/assets/archives/CODIGO%20DE%20ETICA%20DEL%20CONTADOR%20PERUANO.pdf" target="_blank" class="font-semibold text-[#4F2D3D] hover:text-[#B97A8C]">Ética Contador</a></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="rounded-3xl border border-[#B97A8C]/10 overflow-hidden bg-[#EFE3E1] accordion-item">
+                <button class="w-full flex items-center justify-between p-5 accordion-title text-left" type="button">
+                  <span class="font-display text-lg text-[#4F2D3D]">Nivel 2 • Ciclos 3 y 4</span>
+                  <span class="text-[#4F2D3D]/70">+</span>
+                </button>
+                <div class="accordion-panel px-5 pb-5 pt-0">
+                  <ul class="space-y-3 text-[#4F2D3D]/90">
+                    <li><a href="https://ura.pe/que-son-las-normas-internacionales-de-informacion-financiera-niif/?captcha" target="_blank" class="font-semibold text-[#4F2D3D] hover:text-[#B97A8C]">NIIF</a></li>
+                    <li><a href="https://www.youtube.com/watch?v=OF9mZ4QcZ1c&list=PLFZsgYQqg__go926Oax9izrjFPIJATx9f&pp=iAQB0gcJCZ8Ca94AFGB0" target="_blank" class="font-semibold text-[#4F2D3D] hover:text-[#B97A8C]">Dinámica PCGE</a></li>
+                    <li><a href="https://www.zegel.edu.pe/blog/zegel-al-dia/todo-sobre-las-utilidades-cts-y-gratificaciones-este-2026-en-peru" target="_blank" class="font-semibold text-[#4F2D3D] hover:text-[#B97A8C]">Derecho laboral peruano</a></li>
+                    <li><a href="https://youtu.be/R1MQ8Rf7HcU" target="_blank" class="font-semibold text-[#4F2D3D] hover:text-[#B97A8C]">Fiscalización SUNAT</a></li>
+                    <li><a href="https://orientacion.sunat.gob.pe/05-registros-electronicos-sire" target="_blank" class="font-semibold text-[#4F2D3D] hover:text-[#B97A8C]">SIRE SUNAT</a></li>
+                    <li><a href="https://runahr.com/pe/recursos/salario/codigo-tributario/" target="_blank" class="font-semibold text-[#4F2D3D] hover:text-[#B97A8C]">Código Tributario MEF</a></li>
+                    <li><a href="https://orientacion.sunat.gob.pe/declara-facil-621-igv-renta-mensual" target="_blank" class="font-semibold text-[#4F2D3D] hover:text-[#B97A8C]">Declara Fácil</a></li>
+                    <li><a href="https://www.youtube.com/watch?v=y3I7_vHn5eQ" target="_blank" class="font-semibold text-[#4F2D3D] hover:text-[#B97A8C]">Economía Firma</a></li>
+                    <li><a href="https://www.sbs.gob.pe/usuarios" target="_blank" class="font-semibold text-[#4F2D3D] hover:text-[#B97A8C]">Tasas SBS</a></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="rounded-3xl border border-[#B97A8C]/10 overflow-hidden bg-[#EFE3E1] accordion-item">
+                <button class="w-full flex items-center justify-between p-5 accordion-title text-left" type="button">
+                  <span class="font-display text-lg text-[#4F2D3D]">Nivel 3 • Ciclos 5 y 6</span>
+                  <span class="text-[#4F2D3D]/70">+</span>
+                </button>
+                <div class="accordion-panel px-5 pb-5 pt-0">
+                  <ul class="space-y-3 text-[#4F2D3D]/90">
+                    <li><a href="https://www.youtube.com/watch?v=V9X75x3D720" target="_blank" class="font-semibold text-[#4F2D3D] hover:text-[#B97A8C]">Costos Industriales</a></li>
+                    <li><a href="https://www.youtube.com/watch?v=E_DOfR_w2W4" target="_blank" class="font-semibold text-[#4F2D3D] hover:text-[#B97A8C]">NIC 12 IR Diferido</a></li>
+                    <li><a href="https://orientacion.sunat.gob.pe/regimen-mype-tributario-rmt" target="_blank" class="font-semibold text-[#4F2D3D] hover:text-[#B97A8C]">MYPE Tributario</a></li>
+                    <li><a href="https://www.gob.pe/institucion/minjus/normas-legales/259648-26887" target="_blank" class="font-semibold text-[#4F2D3D] hover:text-[#B97A8C]">Ley Sociedades</a></li>
+                    <li><a href="https://www.youtube.com/watch?v=un9vRInl468" target="_blank" class="font-semibold text-[#4F2D3D] hover:text-[#B97A8C]">Ratios Financieros</a></li>
+                    <li><a href="https://www.youtube.com/watch?v=Yf0o6m6F0v8" target="_blank" class="font-semibold text-[#4F2D3D] hover:text-[#B97A8C]">Consolidación EEFF</a></li>
+                    <li><a href="https://www.sbs.gob.pe/" target="_blank" class="font-semibold text-[#4F2D3D] hover:text-[#B97A8C]">Plan SBS Bancos</a></li>
+                    <li><a href="https://www.youtube.com/watch?v=3u_A0p_7h0U" target="_blank" class="font-semibold text-[#4F2D3D] hover:text-[#B97A8C]">Presupuesto Maestro</a></li>
+                    <li><a href="https://www.mef.gob.pe/es/contabilidad-publica" target="_blank" class="font-semibold text-[#4F2D3D] hover:text-[#B97A8C]">Contabilidad Pública</a></li>
+                    <li><a href="https://www.youtube.com/watch?v=8mG_N-K0m7A" target="_blank" class="font-semibold text-[#4F2D3D] hover:text-[#B97A8C]">VAN y TIR Excel</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <section class="mt-12 grid lg:grid-cols-2 gap-8 items-center animate-fade-up">
+        <div class="rounded-[2rem] overflow-hidden border border-[#B97A8C]/20 bg-white note-shadow">
+          <img
+            src="img/img-playa.jpg"
+            alt="Playa con luces"
+            class="w-full h-[420px] object-cover transition-all duration-500 hover:scale-105"
+          />
+        </div>
+        <div class="rounded-[2rem] border border-[#B97A8C]/25 bg-[#D8C5C6]/85 p-8 note-shadow">
+          <p class="text-sm uppercase tracking-[0.18em] text-[#4F2D3D]/70 mb-3">Nuestra historia</p>
+          <h2 class="font-display text-4xl text-[#4F2D3D] mb-5">Nuestra Historia</h2>
+          <p class="text-lg leading-relaxed text-[#4F2D3D]/85">
+            Nuestra historia comenzó con la determinación de Ingrid, futura contadora, y Sergio, futuro abogado, tejimos un romance veloz pero de cimientos inquebrantables. Lo que nació como una chispa pronto se transformó en un amor profundo que madura con cada nuevo amanecer. A pesar de los kilómetros que a veces nos separan y los desafíos que la vida impone en el camino, nuestra promesa permanece intacta. Con una calidez sencilla y sincera, hemos aprendido que no hay obstáculo capaz de apagar nuestro brillo si caminamos de la mano. Cada día es una oportunidad renovada para elegirnos, demostrando que nuestra unión es el proyecto más valioso que hemos decidido emprender juntos.
+          </p>
+          <div class="mt-6 inline-flex items-center gap-2 text-[#B97A8C] text-2xl animate-pulse">
+            <span>♥</span>
+            <span class="font-semibold text-sm tracking-[0.18em]">Amor y contabilidad</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        document.querySelectorAll('.accordion-item button').forEach(function (button) {
+          button.addEventListener('click', function () {
+            const item = this.closest('.accordion-item');
+            item.classList.toggle('accordion-active');
+          });
+        });
+
+        const searchInput = document.getElementById('searchInput');
+        searchInput.addEventListener('input', function () {
+          const query = this.value.toLowerCase();
+          document.querySelectorAll('.searchable-card').forEach(function (card) {
+            const text = card.textContent.toLowerCase();
+            card.style.display = text.includes(query) ? 'block' : 'none';
+          });
+          document.querySelectorAll('#curriculumAccordions li').forEach(function (item) {
+            const text = item.textContent.toLowerCase();
+            item.style.display = text.includes(query) ? 'list-item' : 'none';
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
